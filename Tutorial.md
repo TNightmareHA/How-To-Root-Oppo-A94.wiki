@@ -134,11 +134,15 @@ Now click **BOOT DEVICE**.
 
 <img width="1436" height="308" alt="BootDevice" src="https://github.com/user-attachments/assets/915a55f2-8441-4f34-aa3c-7f2a56e5e20e" />
 
+***
+
 ### Power Off Device
 
 Now let's get to phone's doing. Power off your phone.
 
 https://github.com/user-attachments/assets/fb5c81c4-0512-48c4-88d2-59aa1ba84be6
+
+### Connect Device
 
 And then get a working **USB Wire Connector**, or else it won't work.
 
@@ -165,4 +169,15 @@ https://github.com/user-attachments/assets/1f51bca0-0b27-4240-b1d1-18261bed2464
 Now we must redo our thing again by pressing all buttons and then plugging our wire connector. And it should show this, and immediately release all buttons!
 
 https://github.com/user-attachments/assets/7bcc4390-bd35-4be9-a5b9-1513363480c3
+
+### Backing Up Firmware Files
+
+First, create a folder in your Desktop, name it whatever you want, but keep it simple and connected to your firmware's phone name. (eg. CPH2203_F.72)
+
+<img width="1080" height="731" alt="Folder" src="https://github.com/user-attachments/assets/7c4a4370-1bf8-4427-aef2-c5881dc9362a" />
+
+Next thing you gonna do is check the color blue thing to list all your firmware files.
+
+<img width="1426" height="608" alt="Uncheck" src="https://github.com/user-attachments/assets/2fe2fee3-7870-4408-b37a-bbf22746a764" />
+<img width="76" height="534" alt="Check" src="https://github.com/user-attachments/assets/904c46d7-a2b4-4030-8844-a316e9016530" />
 
