@@ -142,7 +142,7 @@ Now let's get to phone's doing. Power off your phone.
 
 https://github.com/user-attachments/assets/fb5c81c4-0512-48c4-88d2-59aa1ba84be6
 
-### Connect Device
+### Step 6: Connect Device
 
 And then get a working **USB Wire Connector**, or else it won't work.
 
@@ -172,7 +172,7 @@ https://github.com/user-attachments/assets/7bcc4390-bd35-4be9-a5b9-1513363480c3
 
 ***
 
-### Step 6: Backing Up Firmware Files
+### Step 7: Backing Up Firmware Files
 
 First, create a folder in your Desktop, name it whatever you want, but keep it simple and connected to your firmware's phone name. (eg. CPH2203_F.72)
 
@@ -183,3 +183,59 @@ Next thing you gonna do is check the color blue thing to list all your firmware 
 <img width="1426" height="608" alt="Uncheck" src="https://github.com/user-attachments/assets/2fe2fee3-7870-4408-b37a-bbf22746a764" />
 <img width="76" height="534" alt="Check" src="https://github.com/user-attachments/assets/904c46d7-a2b4-4030-8844-a316e9016530" />
 
+Next, click the **READ BACK** button.
+
+<img width="1423" height="162" alt="ReadBack" src="https://github.com/user-attachments/assets/5bcd0112-2348-425b-bcc1-3baee599c31a" />
+
+Next, click **Scatter ROM**, not **Full Dump**.
+
+<img width="724" height="213" alt="ScatterROM" src="https://github.com/user-attachments/assets/c016eae8-f103-4b6d-be21-219180a18682" />
+
+Next, click **Select Folder** to start dumping your firmware's file.
+
+<img width="967" height="553" alt="SelectFolder" src="https://github.com/user-attachments/assets/48b529b7-ea9b-4bda-b888-84f07353e151" />
+
+Now it should start dumping your files and DO NOT TOUCH your wire, move your phone or else it might soft brick your phone.
+
+<img width="477" height="804" alt="Dumping" src="https://github.com/user-attachments/assets/1ec79ec6-d155-4f11-aa23-aeda269b7a44" />
+
+### Step 8: Unlocking Bootloader
+
+After backing up your firmware, it's good to go if something goes wrong and flash it again when your phone goes soft brick.
+
+Now let's unlock the bootloader by pressing the **PERM | UNLOCK BL**.
+
+<img width="532" height="155" alt="PermaUnlockBootloader" src="https://github.com/user-attachments/assets/478b864d-0152-4a07-aeab-92d40ba018ba" />
+
+Now we need to patch our **PATCH DM-VERIFY** in order to us to not go to into bootloops after unlocking bootloader.
+
+<img width="483" height="136" alt="PatchDM" src="https://github.com/user-attachments/assets/09bd6b54-7a5a-4b52-84b3-f3be63ac8cc2" />
+<img width="421" height="153" alt="PatchDMVerity" src="https://github.com/user-attachments/assets/72eb9151-3c6e-47c6-ba18-a979ffc29dcb" />
+
+Noe let's go to **FORMAT DATA** and format our data, since after unlocking bootloader, **Recovery Mode** buttons (Volume Down and Power Button) won't work due to bootloader's function of OPPO.
+
+Select both **method 1** and **method 3** for _formatting our data_ to check if our **Recovery Mode** is working.
+
+Also hit **Select** for each.
+
+<img width="351" height="181" alt="Method1" src="https://github.com/user-attachments/assets/a1408e43-f058-4730-9b2b-37f18bc60e9b" />
+
+and
+
+<img width="352" height="171" alt="Method3" src="https://github.com/user-attachments/assets/097a46e2-c6e5-455e-aba7-8a44e332b17c" />
+
+### Step 9: Booting / Testing For Issues
+
+Now hit **REBOOT** button and unplug your device and power it on.
+
+<img width="226" height="42" alt="REBOOT" src="https://github.com/user-attachments/assets/41ca2372-67e4-4a88-a3b7-fd5570095822" />
+
+Now wait and test for issues.
+
+As you can see, the phone boots and it goes to Recovery Mode to wipe the d
+
+ata and it did, and then it boots normally and it loops again to Recovery Mode to manually format the data again.
+
+https://github.com/user-attachments/assets/9cc28762-a0e7-4077-a6d0-a52ad5d1e574
+
+You have successfully unlocked the bootloader!
