@@ -47,6 +47,10 @@ This guide walks you through turning off driver signature verification on a Wind
 
 <img width="516" height="309" alt="Windows-Driver-Verification" src="https://github.com/user-attachments/assets/5f973aa0-cf01-4f1f-af57-a3b40d1dd783" />
 
+***
+
 ### Step 2: Install MTK Drivers
 
-1. Signed MediaTek USB VCOM Auto-Installer Drivers (Compatible with all MT**** devices) - https://mega.nz/file/3h8BSY5J#0sfvyru6Hl6FsryUO2v9Yi1mmtsE4wrze68L4rjSGNk
+1. MediaTek Device Drivers - https://www.mediafire.com/file/qhrldyrzhqc7dii/Mediatek_Driver_Auto_Installer_v1.1352%255B1%255D.rar/file
+
+2. OPPO USB Drivers - https://oppousbdriver.com/wp-content/uploads/Oppo-USB-Driver-Setup-V3.2.1.1.zip
