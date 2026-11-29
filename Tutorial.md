@@ -12,6 +12,20 @@ First off, we need to disable the Windows Driver Signature, so therefore we can 
 
 This guide walks you through turning off driver signature verification on a Windows PC. Starting with Windows 7—and strictly enforced in Windows 8 and newer—the operating system blocks any drivers that lack a digital signature by default. Trying to install these triggers a "Windows can't verify the publisher of this driver software" error. However, an unsigned driver isn't automatically unsafe. If you need to install one manually using an executable installer or a setup information **(.inf)** file, you will first need to disable driver signature enforcement.
 
-1. In Windows, go to PC settings (you can search for it in Start Menu).
+1. Navigate to Windows **Settings** by locating it through the Start Menu search function.
 <img width="857" height="935" alt="Settings" src="https://github.com/user-attachments/assets/0eaed5b1-2819-4d44-bbb4-f86e090e69f7" />
-
+2. Locate and select the **Update & Security** option, which appears as **Update & Recovery** depending on your Windows version.
+<img width="306" height="499" alt="Windows Update" src="https://github.com/user-attachments/assets/605bf233-16aa-4d12-9032-6ee482ed0878" />
+3. Navigate to the left-hand menu and select the **Recovery** tab.
+<img width="1009" height="79" alt="Advanced options" src="https://github.com/user-attachments/assets/0c0933a9-d3a6-46e8-a4ce-8f729c2505ca" />
+<img width="1019" height="394" alt="Recovery" src="https://github.com/user-attachments/assets/13e691a5-8414-4a5a-a74c-99b1c2dbefbd" />
+4. Locate the **Advanced startup** heading and select the **Restart now** button
+<img width="1024" height="477" alt="Restart now" src="https://github.com/user-attachments/assets/30727f24-aa1d-4030-bec7-4aa04a1d6d5e" />
+5. As an alternative method, access the **Start Menu**, select the **Power** icon, and depress the **Shift** key while clicking **Restart**, releasing the key once the reboot sequence initiates.
+6. The system will reboot into the Windows Recovery Environment, recognizable by its blue background.
+7. From the available options, select **Troubleshoot**.
+8. Proceed by selecting **Advanced options** (listed as **Advanced setup** on certain Windows builds)
+9. Choose **Startup Settings** from the advanced menu.
+10. Click the **Restart** button to proceed.
+11. Upon rebooting, select the **Disable driver signature enforcement** option by pressing the **7** key (or **F7**) on your keyboard, after which the system will automatically restart.
+12. Following the reboot, you may proceed with installing unsigned drivers as normal; when Windows displays a security warning prompt, select **Install this driver software anyway** to complete the installation.
