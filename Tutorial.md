@@ -64,3 +64,22 @@ Note: As of current time, unlocking the **Bootloader** using MTK Client is not p
 
 Join this Telegram to get free trial of **Unlock Tool**: https://t.me/darstool_ramdisk (Currently the one that I'm using)
 * Download their latest version of Dars Tool, as of I created this page their version is V5.8 and will be releasing V5.8.1 soon. Make sure to give a feddback to the admin so they know that you're supporting them, because they might stop producing free unlock tool.
+
+<img width="418" height="540" alt="Forbidden Error" src="https://github.com/user-attachments/assets/0fbc3db9-8867-4f8d-9f01-eec35e6cdd01" />
+
+Also there's a bug with it, and I will walk you through with it.
+* Step 1: Search **Control Panel** and open it.
+
+<img width="829" height="351" alt="ControlPanel" src="https://github.com/user-attachments/assets/0374ccb0-7dc6-4174-87fd-b6455377cd08" />
+
+* Step 2: Select **Network and Internet** tab.
+
+<img width="279" height="65" alt="NetworkandInternet" src="https://github.com/user-attachments/assets/640fb8bd-8686-42b6-9a40-d181ec49a79a" />
+
+* Step 3: Select **Network and Sharing Center** tab.
+
+<img width="582" height="59" alt="NetworkandSharingCenter" src="https://github.com/user-attachments/assets/13ab2510-f288-4f09-87e7-09241726d7f4" />
+
+* Step 4: On your left tab, select **Change adapter settings**.
+
+<img width="701" height="230" alt="ChangeAdapterSettings" src="https://github.com/user-attachments/assets/f7459d50-2e64-42af-892a-562a0d1ff145" />
