@@ -105,3 +105,31 @@ Password: any password
 And then **Login**.
 
 <img width="406" height="547" alt="UToolCredentials" src="https://github.com/user-attachments/assets/b5a96e93-dec4-4ed6-97a7-aed275405ded" />
+
+### Unlocking Bootloader using Unlock Tool
+
+<img width="1920" height="1080" alt="Screenshot (560)" src="https://github.com/user-attachments/assets/032986ba-9107-4383-9909-7777dd3d6c3b" />
+
+Now that Unlock Tool is working.
+
+Proceed to **MediaTek** tab.
+
+<img width="1091" height="91" alt="MediaTek" src="https://github.com/user-attachments/assets/ac051ca9-fa7b-4107-ac9c-8f8198e84165" />
+
+Click the **PRELOADER Auth**.
+
+<img width="1433" height="608" alt="Preloader" src="https://github.com/user-attachments/assets/484a73e2-ce43-4f84-9efa-1cbbbf289e5f" />
+
+In the **Selection**, select the **Oppo Realme V3** and hit **Select** button.
+
+<img width="418" height="510" alt="OppoRealMeV3" src="https://github.com/user-attachments/assets/9a8b6945-5f1d-446b-8067-e298f7eff306" />
+
+Now click **BOOT DEVICE**.
+
+<img width="1436" height="308" alt="BootDevice" src="https://github.com/user-attachments/assets/915a55f2-8441-4f34-aa3c-7f2a56e5e20e" />
+
+### Power Off Device
+
+Now let's get to phone's doing. Power off your phone.
+
+https://github.com/user-attachments/assets/fb5c81c4-0512-48c4-88d2-59aa1ba84be6
