@@ -199,6 +199,8 @@ Now it should start dumping your files and DO NOT TOUCH your wire, move your pho
 
 <img width="477" height="804" alt="Dumping" src="https://github.com/user-attachments/assets/1ec79ec6-d155-4f11-aa23-aeda269b7a44" />
 
+***
+
 ### Step 8: Unlocking Bootloader
 
 After backing up your firmware, it's good to go if something goes wrong and flash it again when your phone goes soft brick.
@@ -224,6 +226,8 @@ and
 
 <img width="352" height="171" alt="Method3" src="https://github.com/user-attachments/assets/097a46e2-c6e5-455e-aba7-8a44e332b17c" />
 
+***
+
 ### Step 9: Booting / Testing For Issues
 
 Now hit **REBOOT** button and unplug your device and power it on.
@@ -239,3 +243,22 @@ ata and it did, and then it boots normally and it loops again to Recovery Mode t
 https://github.com/user-attachments/assets/9cc28762-a0e7-4077-a6d0-a52ad5d1e574
 
 You have successfully unlocked the bootloader!
+
+***
+
+## How To Root
+
+Now we will begin rooting our Oppo A94 (CPH2203)
+
+### Step 1: Download Magisk APK
+
+Your phone successfully booted and now get Magisk here their APK.
+
+Magisk Official - https://github.com/topjohnwu/magisk
+
+### Step 2: Patching boot.img
+
+Once again connect your PC to your Phone and get the boot.img in the dumped folder you backed up (boot.img) and place it into your phone.
+
+<img width="615" height="547" alt="boot" src="https://github.com/user-attachments/assets/359c913f-075c-429a-b323-641d25a5f2e2" />
+<img width="707" height="307" alt="Oppo A94" src="https://github.com/user-attachments/assets/07168265-a248-4240-b9bb-6b120940de90" />
