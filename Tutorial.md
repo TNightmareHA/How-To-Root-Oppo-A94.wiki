@@ -153,4 +153,5 @@ Here's a quick tutorial for buttons:
 Hold the three buttons together before plugging.
 
 https://github.com/user-attachments/assets/47327c08-81b1-459c-a218-a46c14946082
+
 <img width="466" height="247" alt="Failed Handshake" src="https://github.com/user-attachments/assets/8db07525-e0ea-4a4d-8044-efaaa6039588" />
