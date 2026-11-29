@@ -110,7 +110,9 @@ And then **Login**.
 
 ***
 
-### Step 4: Unlocking Bootloader using Unlock Tool
+### Step 4: Backing Up Firmware using Unlock Tool
+
+Before we unlock our Bootloader, we must backup our firmware first or else we will get stuck on soft bricked.
 
 <img width="1920" height="1080" alt="Screenshot (560)" src="https://github.com/user-attachments/assets/032986ba-9107-4383-9909-7777dd3d6c3b" />
 
@@ -137,3 +139,18 @@ Now click **BOOT DEVICE**.
 Now let's get to phone's doing. Power off your phone.
 
 https://github.com/user-attachments/assets/fb5c81c4-0512-48c4-88d2-59aa1ba84be6
+
+And then get a working **USB Wire Connector**, or else it won't work.
+
+Ready your hand to trigger the volume up and down along with power button.
+
+Also make sure that the panel is working.
+
+<img width="469" height="111" alt="Panel" src="https://github.com/user-attachments/assets/ea08ed26-c891-4ade-93ea-88e47fe14fb7" />
+
+Here's a quick tutorial for buttons:
+
+Hold the three buttons together before plugging.
+
+https://github.com/user-attachments/assets/47327c08-81b1-459c-a218-a46c14946082
+<img width="466" height="247" alt="Failed Handshake" src="https://github.com/user-attachments/assets/8db07525-e0ea-4a4d-8044-efaaa6039588" />
