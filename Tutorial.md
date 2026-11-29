@@ -2,7 +2,8 @@
 
 Note: We will not be using **TWRP** as it is not currently supported (As of the current ColorOS version, fastboot is currently locked in their binaries), but maybe in the future.
 * PC / Laptop
-* Unlock Tool - https://www.unlocktool.org/
+* Unlock Tool / MTK Client
+* MTK Drivers
 
 ## MTK Drivers Installation
 
@@ -54,3 +55,12 @@ This guide walks you through turning off driver signature verification on a Wind
 1. MediaTek Device Drivers - https://www.mediafire.com/file/qhrldyrzhqc7dii/Mediatek_Driver_Auto_Installer_v1.1352%255B1%255D.rar/file
 
 2. OPPO USB Drivers - https://oppousbdriver.com/wp-content/uploads/Oppo-USB-Driver-Setup-V3.2.1.1.zip
+
+Voila, you have successfully installed the following drivers! You still need to restart your PC / Laptop after installing the drivers and you're ready for the next step.
+
+### Step 3: Unlock Tool / MTK Client | Unlocking Bootloader
+
+Note: As of current time, unlocking the **Bootloader** using MTK Client is not possible with commands due to _restrictions of OPPO_. But it's possible with **Unlock Tool**.
+
+Join this Telegram to get free trial of **Unlock Tool**: https://t.me/darstool_ramdisk (Currently the one that I'm using)
+* Download their latest version of Dars Tool, as of I created this page their version is V5.8 and will be releasing V5.8.1 soon. Make sure to give a feddback to the admin so they know that you're supporting them, because they might stop producing free unlock tool.
