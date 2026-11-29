@@ -136,7 +136,7 @@ Now click **BOOT DEVICE**.
 
 ***
 
-### Power Off Device
+### Step 5: Power Off Device
 
 Now let's get to phone's doing. Power off your phone.
 
@@ -170,7 +170,9 @@ Now we must redo our thing again by pressing all buttons and then plugging our w
 
 https://github.com/user-attachments/assets/7bcc4390-bd35-4be9-a5b9-1513363480c3
 
-### Backing Up Firmware Files
+***
+
+### Step 6: Backing Up Firmware Files
 
 First, create a folder in your Desktop, name it whatever you want, but keep it simple and connected to your firmware's phone name. (eg. CPH2203_F.72)
 
