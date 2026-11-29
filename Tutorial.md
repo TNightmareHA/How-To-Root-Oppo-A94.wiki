@@ -44,3 +44,5 @@ This guide walks you through turning off driver signature verification on a Wind
 11. Upon rebooting, select the **Disable driver signature enforcement** option by pressing the **7** key (or **F7**) on your keyboard, after which the system will automatically restart.
 
 12. Following the reboot, you may proceed with installing unsigned drivers as normal; when Windows displays a security warning prompt, select **Install this driver software anyway** to complete the installation.
+
+<img width="516" height="309" alt="Windows-Driver-Verification" src="https://github.com/user-attachments/assets/5f973aa0-cf01-4f1f-af57-a3b40d1dd783" />
