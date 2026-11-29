@@ -49,4 +49,4 @@ This guide walks you through turning off driver signature verification on a Wind
 
 ### Step 2: Install MTK Drivers
 
-asd
+1. Signed MediaTek USB VCOM Auto-Installer Drivers (Compatible with all MT**** devices) - https://www.hovatek.com/redirectcode.php?link=aHR0cHM6Ly9tZWdhLm56LyMhM2g4QlNZNUohMHNmdnlydTZIbDZGc3J5VU8ydjlZaTFtbXRzRTR3cnplNjhMNHJqU0dOaw==&source=forum
