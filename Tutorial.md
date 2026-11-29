@@ -60,7 +60,7 @@ Voila, you have successfully installed the following drivers! You still need to 
 
 ***
 
-### Step 3: Unlock Tool / MTK Client | Unlocking Bootloader
+### Step 3: Unlock Tool / MTK Client
 
 Note: As of current time, unlocking the **Bootloader** using MTK Client is not possible with commands due to _restrictions of OPPO_. But it's possible with **Unlock Tool**.
 
@@ -108,7 +108,9 @@ And then **Login**.
 
 <img width="406" height="547" alt="UToolCredentials" src="https://github.com/user-attachments/assets/b5a96e93-dec4-4ed6-97a7-aed275405ded" />
 
-### Unlocking Bootloader using Unlock Tool
+***
+
+### Step 4: Unlocking Bootloader using Unlock Tool
 
 <img width="1920" height="1080" alt="Screenshot (560)" src="https://github.com/user-attachments/assets/032986ba-9107-4383-9909-7777dd3d6c3b" />
 
