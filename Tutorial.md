@@ -155,3 +155,14 @@ Hold the three buttons together before plugging.
 https://github.com/user-attachments/assets/47327c08-81b1-459c-a218-a46c14946082
 
 <img width="466" height="247" alt="Failed Handshake" src="https://github.com/user-attachments/assets/8db07525-e0ea-4a4d-8044-efaaa6039588" />
+
+If it fails to handshake, that means you have to redo it by booting the device until your phone brand logo appears (OPPO).
+
+To redo it, unplug the wire, and you must hold all three buttons again until you boot into **Recovery Mode** and **Power Off** your phone once again.
+
+https://github.com/user-attachments/assets/1f51bca0-0b27-4240-b1d1-18261bed2464
+
+Now we must redo our thing again by pressing all buttons and then plugging our wire connector. And it should show this, and immediately release all buttons!
+
+https://github.com/user-attachments/assets/7bcc4390-bd35-4be9-a5b9-1513363480c3
+
