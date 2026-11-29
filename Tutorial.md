@@ -58,6 +58,8 @@ This guide walks you through turning off driver signature verification on a Wind
 
 Voila, you have successfully installed the following drivers! You still need to restart your PC / Laptop after installing the drivers and you're ready for the next step.
 
+***
+
 ### Step 3: Unlock Tool / MTK Client | Unlocking Bootloader
 
 Note: As of current time, unlocking the **Bootloader** using MTK Client is not possible with commands due to _restrictions of OPPO_. But it's possible with **Unlock Tool**.
