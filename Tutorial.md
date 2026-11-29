@@ -83,3 +83,15 @@ Also there's a bug with it, and I will walk you through with it.
 * Step 4: On your left tab, select **Change adapter settings**.
 
 <img width="701" height="230" alt="ChangeAdapterSettings" src="https://github.com/user-attachments/assets/f7459d50-2e64-42af-892a-562a0d1ff145" />
+
+* Step 5: Now that you're on the **Network Connections** panel. Right click your internet provider, then click **Properties**.
+
+<img width="790" height="93" alt="NetworkConnections" src="https://github.com/user-attachments/assets/eaf52186-0f67-4a06-8721-90c37d928c74" />
+<img width="419" height="281" alt="Properties" src="https://github.com/user-attachments/assets/d438e0c7-6b26-4b16-a7a2-d257f1176f35" />
+
+* Step 6: Scroll down on the list, find the **Internet Protocol Version 6 (TCP/IPv6)**. Then uncheck it and press **OK**.
+
+<img width="328" height="176" alt="CheckedIPv6" src="https://github.com/user-attachments/assets/9e3d5d31-d795-41a4-a48d-1a1a120cb711" />
+<img width="346" height="323" alt="UncheckIPv6" src="https://github.com/user-attachments/assets/162e8bd2-df7b-4e4c-a0d7-586e41e200f1" />
+
+You may close the panels you have opened and let's proceed to the next step.
