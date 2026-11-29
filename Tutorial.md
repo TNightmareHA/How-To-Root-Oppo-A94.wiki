@@ -96,41 +96,41 @@ Also there's a bug with it, and I will walk you through with it.
 <img width="328" height="176" alt="CheckedIPv6" src="https://github.com/user-attachments/assets/9e3d5d31-d795-41a4-a48d-1a1a120cb711" />
 <img width="346" height="323" alt="UncheckIPv6" src="https://github.com/user-attachments/assets/162e8bd2-df7b-4e4c-a0d7-586e41e200f1" />
 
-You may close the panels you have opened and let's proceed to the next step. Now open **DarsUnlocker** as **Administrator** or else it won't work.
+**Note**: You may close the **panels** you have opened and let's proceed to the next step. Now open **DarsUnlocker** as **Administrator** or else it won't work.
 
 <img width="780" height="398" alt="DarsAdminRun" src="https://github.com/user-attachments/assets/eac93634-3f14-4611-9f5a-f8ca61ee9864" />
 
-Now enter for:
-Username: aminebazouka
-Password: any password
+* Step 7: Now enter the credentials.
+* Username: aminebazouka
+* Password: any password
 
-And then **Login**.
+* And then press **Login** button.
 
 <img width="406" height="547" alt="UToolCredentials" src="https://github.com/user-attachments/assets/b5a96e93-dec4-4ed6-97a7-aed275405ded" />
+
+You Have Successfully Opened Unlock Tool (Powerful Tool).
 
 ***
 
 ### Step 4: Backing Up Firmware using Unlock Tool
 
-Before we unlock our Bootloader, we must backup our firmware first or else we will get stuck on soft bricked.
+**Note**: Before we unlock our **Bootloader**, we must backup our **Firmware** first or else we will get stuck on soft bricked.
 
 <img width="1920" height="1080" alt="Screenshot (560)" src="https://github.com/user-attachments/assets/032986ba-9107-4383-9909-7777dd3d6c3b" />
 
-Now that Unlock Tool is working.
-
-Proceed to **MediaTek** tab.
+1. Now that Unlock Tool is working. Proceed to **MediaTek** tab.
 
 <img width="1091" height="91" alt="MediaTek" src="https://github.com/user-attachments/assets/ac051ca9-fa7b-4107-ac9c-8f8198e84165" />
 
-Click the **PRELOADER Auth**.
+2. Click the **PRELOADER Auth**.
 
 <img width="1433" height="608" alt="Preloader" src="https://github.com/user-attachments/assets/484a73e2-ce43-4f84-9efa-1cbbbf289e5f" />
 
-In the **Selection**, select the **Oppo Realme V3** and hit **Select** button.
+3. In the **Selection**, select the **Oppo Realme V3** and hit **Select** button.
 
 <img width="418" height="510" alt="OppoRealMeV3" src="https://github.com/user-attachments/assets/9a8b6945-5f1d-446b-8067-e298f7eff306" />
 
-Now click **BOOT DEVICE**.
+4. Now click **BOOT DEVICE**.
 
 <img width="1436" height="308" alt="BootDevice" src="https://github.com/user-attachments/assets/915a55f2-8441-4f34-aa3c-7f2a56e5e20e" />
 
@@ -138,35 +138,30 @@ Now click **BOOT DEVICE**.
 
 ### Step 5: Power Off Device
 
-Now let's get to phone's doing. Power off your phone.
+**Note**: Now let's get to phone's doing. Power off your phone.
 
 https://github.com/user-attachments/assets/fb5c81c4-0512-48c4-88d2-59aa1ba84be6
 
+***
+
 ### Step 6: Connect Device
 
-And then get a working **USB Wire Connector**, or else it won't work.
-
-Ready your hand to trigger the volume up and down along with power button.
-
-Also make sure that the panel is working.
+**Note**: And then get a working **USB Wire Connector**, or else it won't work. Ready your hand to trigger the volume up and down along with power button. Also make sure that the panel is working.
 
 <img width="469" height="111" alt="Panel" src="https://github.com/user-attachments/assets/ea08ed26-c891-4ade-93ea-88e47fe14fb7" />
 
 Here's a quick tutorial for buttons:
-
-Hold the three buttons together before plugging.
+1. Hold the three buttons together before plugging.
 
 https://github.com/user-attachments/assets/47327c08-81b1-459c-a218-a46c14946082
 
 <img width="466" height="247" alt="Failed Handshake" src="https://github.com/user-attachments/assets/8db07525-e0ea-4a4d-8044-efaaa6039588" />
 
-If it fails to handshake, that means you have to redo it by booting the device until your phone brand logo appears (OPPO).
-
-To redo it, unplug the wire, and you must hold all three buttons again until you boot into **Recovery Mode** and **Power Off** your phone once again.
+2. If it fails to handshake, that means you have to redo it by booting the device until your phone brand logo appears (OPPO). To redo it, unplug the wire, and you must hold all three buttons again until you boot into **Recovery Mode** and **Power Off** your phone once again.
 
 https://github.com/user-attachments/assets/1f51bca0-0b27-4240-b1d1-18261bed2464
 
-Now we must redo our thing again by pressing all buttons and then plugging our wire connector. And it should show this, and immediately release all buttons!
+3. Now we must redo our thing again by pressing all buttons and then plugging our wire connector. And it should show this, and immediately release all buttons!
 
 https://github.com/user-attachments/assets/7bcc4390-bd35-4be9-a5b9-1513363480c3
 
@@ -174,28 +169,28 @@ https://github.com/user-attachments/assets/7bcc4390-bd35-4be9-a5b9-1513363480c3
 
 ### Step 7: Backing Up Firmware Files
 
-First, create a folder in your Desktop, name it whatever you want, but keep it simple and connected to your firmware's phone name. (eg. CPH2203_F.72)
+1. First, create a folder in your Desktop, name it whatever you want, but keep it simple and connected to your firmware's phone name. (eg. CPH2203_F.72)
 
 <img width="1080" height="731" alt="Folder" src="https://github.com/user-attachments/assets/7c4a4370-1bf8-4427-aef2-c5881dc9362a" />
 
-Next thing you gonna do is check the color blue thing to list all your firmware files.
+2. Next thing you gonna do is check the color blue thing to list all your firmware files.
 
 <img width="1426" height="608" alt="Uncheck" src="https://github.com/user-attachments/assets/2fe2fee3-7870-4408-b37a-bbf22746a764" />
 <img width="76" height="534" alt="Check" src="https://github.com/user-attachments/assets/904c46d7-a2b4-4030-8844-a316e9016530" />
 
-Next, click the **READ BACK** button.
+3. Next, click the **READ BACK** button.
 
 <img width="1423" height="162" alt="ReadBack" src="https://github.com/user-attachments/assets/5bcd0112-2348-425b-bcc1-3baee599c31a" />
 
-Next, click **Scatter ROM**, not **Full Dump**.
+4. Next, click **Scatter ROM**, not **Full Dump**.
 
 <img width="724" height="213" alt="ScatterROM" src="https://github.com/user-attachments/assets/c016eae8-f103-4b6d-be21-219180a18682" />
 
-Next, click **Select Folder** to start dumping your firmware's file.
+5. Next, click **Select Folder** to start dumping your firmware's file.
 
 <img width="967" height="553" alt="SelectFolder" src="https://github.com/user-attachments/assets/48b529b7-ea9b-4bda-b888-84f07353e151" />
 
-Now it should start dumping your files and DO NOT TOUCH your wire, move your phone or else it might soft brick your phone.
+6. Now it should start dumping your files and DO NOT TOUCH your wire, move your phone or else it might soft brick your phone.
 
 <img width="477" height="804" alt="Dumping" src="https://github.com/user-attachments/assets/1ec79ec6-d155-4f11-aa23-aeda269b7a44" />
 
@@ -203,22 +198,21 @@ Now it should start dumping your files and DO NOT TOUCH your wire, move your pho
 
 ### Step 8: Unlocking Bootloader
 
-After backing up your firmware, it's good to go if something goes wrong and flash it again when your phone goes soft brick.
-
-Now let's unlock the bootloader by pressing the **PERM | UNLOCK BL**.
+**Note**: After backing up your **Firmware**, it's good to go if something goes wrong and flash it again when your phone goes soft brick.
+1. Now let's unlock the bootloader by pressing the **PERM | UNLOCK BL**.
 
 <img width="532" height="155" alt="PermaUnlockBootloader" src="https://github.com/user-attachments/assets/478b864d-0152-4a07-aeab-92d40ba018ba" />
 
-Now we need to patch our **PATCH DM-VERIFY** in order to us to not go to into bootloops after unlocking bootloader.
+2. Now we need to patch our **PATCH DM-VERIFY** in order to us to not go to into bootloops after unlocking bootloader.
 
 <img width="483" height="136" alt="PatchDM" src="https://github.com/user-attachments/assets/09bd6b54-7a5a-4b52-84b3-f3be63ac8cc2" />
 <img width="421" height="153" alt="PatchDMVerity" src="https://github.com/user-attachments/assets/72eb9151-3c6e-47c6-ba18-a979ffc29dcb" />
 
-Noe let's go to **FORMAT DATA** and format our data, since after unlocking bootloader, **Recovery Mode** buttons (Volume Down and Power Button) won't work due to bootloader's function of OPPO.
+3. Now let's go to **FORMAT DATA** and format our data, since after unlocking bootloader, **Recovery Mode** buttons (Volume Down and Power Button) won't work due to bootloader's function of OPPO.
 
-Select both **method 1** and **method 3** for _formatting our data_ to check if our **Recovery Mode** is working.
+4. Select both **method 1** and **method 3** for _formatting our data_ to check if our **Recovery Mode** is working.
 
-Also hit **Select** for each.
+5. Also hit **Select** for each.
 
 <img width="351" height="181" alt="Method1" src="https://github.com/user-attachments/assets/a1408e43-f058-4730-9b2b-37f18bc60e9b" />
 
@@ -256,6 +250,8 @@ Your phone successfully booted and now get Magisk here their APK.
 
 Magisk Official - https://github.com/topjohnwu/magisk
 
+***
+
 ### Step 2: Patching boot.img
 
 Once again connect your PC to your Phone and get the boot.img in the dumped folder you backed up (boot.img) and place it into your phone.
@@ -266,6 +262,9 @@ Once again connect your PC to your Phone and get the boot.img in the dumped fold
 Now open Magisk and do this:
 
 <img width="720" height="1280" alt="OpenMagisk" src="https://github.com/user-attachments/assets/b192948b-cdfb-4aa1-9a4e-d10cbc74352a" />
+
+Click Install
+
 <img width="720" height="1280" alt="ClickPatchFirmware" src="https://github.com/user-attachments/assets/f60710ae-bdb8-491f-914f-a35fb69ba55f" />
 <img width="720" height="1280" alt="SelectFromStorage" src="https://github.com/user-attachments/assets/9a7e3064-6634-4f1d-9df5-7beaba5dac83" />
 <img width="720" height="1280" alt="SelectBoot" src="https://github.com/user-attachments/assets/38ad9654-ad34-4e88-8f34-4709a48ff1bf" />
