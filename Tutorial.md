@@ -94,4 +94,14 @@ Also there's a bug with it, and I will walk you through with it.
 <img width="328" height="176" alt="CheckedIPv6" src="https://github.com/user-attachments/assets/9e3d5d31-d795-41a4-a48d-1a1a120cb711" />
 <img width="346" height="323" alt="UncheckIPv6" src="https://github.com/user-attachments/assets/162e8bd2-df7b-4e4c-a0d7-586e41e200f1" />
 
-You may close the panels you have opened and let's proceed to the next step.
+You may close the panels you have opened and let's proceed to the next step. Now open **DarsUnlocker** as **Administrator** or else it won't work.
+
+<img width="780" height="398" alt="DarsAdminRun" src="https://github.com/user-attachments/assets/eac93634-3f14-4611-9f5a-f8ca61ee9864" />
+
+Now enter for:
+Username: aminebazouka
+Password: any password
+
+And then **Login**.
+
+<img width="406" height="547" alt="UToolCredentials" src="https://github.com/user-attachments/assets/b5a96e93-dec4-4ed6-97a7-aed275405ded" />
