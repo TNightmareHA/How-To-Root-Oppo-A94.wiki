@@ -210,6 +210,8 @@ https://github.com/user-attachments/assets/7bcc4390-bd35-4be9-a5b9-1513363480c3
 
 3. Now let's go to **FORMAT DATA** and format our data, since after unlocking bootloader, **Recovery Mode** buttons (Volume Down and Power Button) won't work due to bootloader's function of OPPO.
 
+<img width="230" height="131" alt="FormatData" src="https://github.com/user-attachments/assets/18150ed1-4609-40e4-96a3-fc39afd02018" />
+
 4. Select both **method 1** and **method 3** for _formatting our data_ to check if our **Recovery Mode** is working.
 
 5. Also hit **Select** for each.
@@ -224,19 +226,17 @@ and
 
 ### Step 9: Booting / Testing For Issues
 
-Now hit **REBOOT** button and unplug your device and power it on.
+1. Now hit **REBOOT** button and unplug your device and power it on.
 
 <img width="226" height="42" alt="REBOOT" src="https://github.com/user-attachments/assets/41ca2372-67e4-4a88-a3b7-fd5570095822" />
 
 Now wait and test for issues.
 
-As you can see, the phone boots and it goes to Recovery Mode to wipe the d
-
-ata and it did, and then it boots normally and it loops again to Recovery Mode to manually format the data again.
+2. As you can see, the phone boots and it goes to Recovery Mode to wipe the data and it did, and then it boots normally and it loops again to Recovery Mode to manually format the data again.
 
 https://github.com/user-attachments/assets/9cc28762-a0e7-4077-a6d0-a52ad5d1e574
 
-You have successfully unlocked the bootloader!
+You Have Successfully Unlocked the **Bootloader**!
 
 ***
 
@@ -254,59 +254,72 @@ Magisk Official - https://github.com/topjohnwu/magisk
 
 ### Step 2: Patching boot.img
 
-Once again connect your PC to your Phone and get the boot.img in the dumped folder you backed up (boot.img) and place it into your phone.
+1. Once again connect your PC to your Phone and get the boot.img in the dumped folder you backed up (boot.img).
 
 <img width="615" height="547" alt="boot" src="https://github.com/user-attachments/assets/359c913f-075c-429a-b323-641d25a5f2e2" />
+
+2. Then place it in your phone.
+
 <img width="707" height="307" alt="Oppo A94" src="https://github.com/user-attachments/assets/07168265-a248-4240-b9bb-6b120940de90" />
 
-Now open Magisk and do this:
+3. Now open Magisk and do this:
 
 <img width="720" height="1280" alt="OpenMagisk" src="https://github.com/user-attachments/assets/b192948b-cdfb-4aa1-9a4e-d10cbc74352a" />
 
-Click Install
+4. Click **Install**.
 
 <img width="720" height="1280" alt="ClickPatchFirmware" src="https://github.com/user-attachments/assets/f60710ae-bdb8-491f-914f-a35fb69ba55f" />
+
+5. Click **Patch firmware / image**.
+
 <img width="720" height="1280" alt="SelectFromStorage" src="https://github.com/user-attachments/assets/9a7e3064-6634-4f1d-9df5-7beaba5dac83" />
+
+6. **Select from storage** and hit **OK**.
+
 <img width="720" height="1280" alt="SelectBoot" src="https://github.com/user-attachments/assets/38ad9654-ad34-4e88-8f34-4709a48ff1bf" />
 
-After that, go to your PC and connect your phone again. And get the patched boot.img from Magisk.
+7. Lastly, click your **boot.img**. After that, go to your PC and connect your phone again. And get the patched boot.img from Magisk.
 
 <img width="776" height="120" alt="PatchedBootMagisk" src="https://github.com/user-attachments/assets/79eaf05c-9deb-4e8d-872b-97a738e77384" />
 
-Create a new folder in your PC and place the patched boot.img from Magisk.
+8. Create a new folder in your PC and place the patched boot.img from Magisk.
 
 <img width="1080" height="734" alt="NewFolder" src="https://github.com/user-attachments/assets/f39bd2ee-3b17-498e-9caa-98c739456dbd" />
 
+***
+
 ### Step 3: Replacing Stock boot.img
 
-Now open unlock tool and power off your phone again and boot device in Unlock Tool.
-
-And also press all buttons and plug it into your phone and release immediate once it worked.
+1. Now open unlock tool and power off your phone again and boot device in Unlock Tool. And also press all buttons and plug it into your phone and release immediate once it worked.
 
 <img width="1436" height="308" alt="BootDevice" src="https://github.com/user-attachments/assets/fc4c38ae-0063-472e-8e78-0834fed07880" />
 
-Now locate boot in Unlock Tool.
+2. Now locate boot in Unlock Tool.
 
 <img width="231" height="534" alt="LocateBoot" src="https://github.com/user-attachments/assets/8e8381a7-f8fc-4942-988f-9bf3603083d9" />
 
-And **right click** it and click **Write**.
+3. And **right click** it and click **Write**.
 
 <img width="355" height="335" alt="Write" src="https://github.com/user-attachments/assets/b021e532-4c4a-4018-b7a9-03c8bc45eac4" />
 
-Locate your patched boot.img and click **Open**.
+4. Locate your patched boot.img and click **Open**.
 
 <img width="667" height="143" alt="LocateBootImage" src="https://github.com/user-attachments/assets/02d5f9d4-cfcf-416b-94ba-202a7efde832" />
 
-Now your phone is successfully rooted.
+5. Now your phone is successfully rooted.
 
 <img width="455" height="131" alt="SuccessfullyRooted" src="https://github.com/user-attachments/assets/b0c29c79-0705-4289-a84c-4ad2c04f7d3f" />
 
-Once again, format data to make it fully function!
+6. Once again, format data to make it fully function!
 
 <img width="230" height="131" alt="FormatData" src="https://github.com/user-attachments/assets/d4bb83ce-f2c8-49de-bee3-fb7200430abf" />
+
 <img width="351" height="181" alt="Method1" src="https://github.com/user-attachments/assets/900a54e3-ed23-48f3-aac2-269901bb897a" />
+
 <img width="352" height="171" alt="Method3" src="https://github.com/user-attachments/assets/b6d89afe-43de-4c75-9653-ab9139faff64" />
 
-And then **REBOOT** in Unlock Tool. That's it!
+7. And then **REBOOT** in Unlock Tool. That's it!
 
 <img width="226" height="42" alt="REBOOT" src="https://github.com/user-attachments/assets/f9622e8f-aaed-4f1b-9f97-fc5649a80397" />
+
+You Have Successfully Rooted Your Phone! Conrgats!
